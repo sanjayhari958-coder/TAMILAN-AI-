@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="ta">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#10101c">
+  <title>TAMILAN AI</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+
+  <header class="header">
+    <div class="logo">T</div>
+    <div class="brand">
+      <h2>TAMILAN AI</h2>
+      <p>Your Personal AI Assistant</p>
+    </div>
+    <button class="menu" id="menuBtn">☰</button>
+  </header>
+
+  <main class="chat" id="chat">
+
+    <section class="welcome" id="welcome">
+      <div class="big-logo">T</div>
+      <h1>வணக்கம்!</h1>
+      <h2>I'm TAMILAN AI</h2>
+      <p>உங்களுக்கு இன்று நான் எப்படி உதவலாம்?</p>
+
+      <div class="cards">
+        <button class="suggestion" data-prompt="தமிழில் ஒரு கதை எழுது">
+          ✍️ <span>Write a Story</span>
+        </button>
+        <button class="suggestion" data-prompt="Explain AI in Tamil">
+          🧠 <span>Learn Something</span>
+        </button>
+        <button class="suggestion" data-prompt="Create a website using HTML">
+          💻 <span>Coding Help</span>
+        </button>
+        <button class="suggestion" data-prompt="Give me YouTube video ideas">
+          🎬 <span>Video Ideas</span>
+        </button>
+      </div>
+    </section>
+
+    <div id="messages"></div>
+
+  </main>
+
+  <footer class="footer">
+    <div class="input-box">
+      <button id="uploadBtn" class="tool">＋</button>
+      <input type="file" id="imageInput" accept="image/*" hidden>
+      <textarea id="messageInput"
+        placeholder="Message TAMILAN AI..."
+        rows="1"></textarea>
+      <button id="voiceBtn" class="tool">🎤</button>
+      <button id="sendBtn" class="send">➤</button>
+    </div>
+
+    <p>AI can make mistakes. Verify important information.</p>
+  </footer>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

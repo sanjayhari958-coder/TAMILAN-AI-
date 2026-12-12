@@ -17,7 +17,7 @@ function addMessage(role, text) {
   const content = document.createElement("div");
   content.className = "message-content";
   content.textContent = text;
-  const history = req.body.messages || [];
+  
   row.appendChild(avatar);
   row.appendChild(content);
 

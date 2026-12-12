@@ -59,7 +59,7 @@ async function sendMessage() {
         "Content-Type": "application/json"
       },
       body: JSON.stringify({
-        messages: chatHistory.slice(-12)
+  history: chatHistory.slice(-12)
       })
     });
 
